@@ -152,7 +152,7 @@ function topbar(title, sub, barPct, metaL, metaR, withBack) {
 function renderHome() {
   var d = doneCount('mcq') + doneCount('tf'), p = pct(d, TOTAL), w = wrongKeys().length;
   var ring = 'conic-gradient(#0d7a5f 0 ' + p + '%,#eceadf ' + p + '% 100%)';
-  var h = '<div class="top"><div class="row"><div class="brand">مبادئ الاقتصاد</div><div class="who">مراجعة هاجر · إجابات الكتاب</div></div>' +
+  var h = '<div class="top"><div class="row"><div class="brand">مراجعة هاجر — لغة أجنبية</div><div class="who">إجابات الكتاب</div></div>' +
     '<div class="bar"><i style="width:' + p + '%"></i></div><div class="meta"><span>خلصت ' + d + ' من ' + TOTAL + '</span><span>الامتحان النهاردة</span></div></div>';
   h += '<div class="body">';
   h += '<div class="hero"><div class="ring" style="background:' + ring + '"><div>' + d + '<small>من ' + TOTAL + '</small></div></div>' +
